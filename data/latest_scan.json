@@ -3,21 +3,21 @@
     "ticker": "AD8.AX",
     "asx_code": "AD8",
     "price": 2.46,
-    "rvol": 1.56,
+    "rvol": 1.61,
     "atr_pct": 4.78,
     "atr_value": 0.1175,
-    "volume_velocity": 1.91,
+    "volume_velocity": 1.98,
     "is_trending": true,
     "market_cap": 208038400,
-    "vwap": 2.2568,
-    "vwap_distance_pct": 9.0,
+    "vwap": 2.2573,
+    "vwap_distance_pct": 8.98,
     "vwap_position": "above",
     "gap_up": false,
     "gap_pct": -0.42,
     "vwap_multiplier": 1.2,
     "gap_bonus": 1.0,
-    "score": 108.07,
-    "pulse_score": 0.26,
+    "score": 108.38,
+    "pulse_score": 0.27,
     "passes_filters": true,
     "filters": {
       "rvol": true,
@@ -25,9 +25,9 @@
       "trend": true,
       "cr": true
     },
-    "recent_volume": 423886.0,
+    "recent_volume": 439674.0,
     "cr_ratio": 1.0,
-    "scanned_at": "2026-12-22T06:19:57.005607",
+    "scanned_at": "2026-12-22T14:26:46.932624",
     "sentiment_score": 0.5,
     "sentiment_posts": 0
   },
@@ -59,7 +59,7 @@
     },
     "recent_volume": 57321980.0,
     "cr_ratio": 0.0,
-    "scanned_at": "2026-12-22T06:20:36.513280",
+    "scanned_at": "2026-12-22T14:28:23.822246",
     "sentiment_score": 0.5,
     "sentiment_posts": 0
   },
@@ -91,7 +91,7 @@
     },
     "recent_volume": 0.0,
     "cr_ratio": 1.0,
-    "scanned_at": "2026-12-22T06:20:39.199735",
+    "scanned_at": "2026-12-22T14:28:30.799218",
     "sentiment_score": 0.5,
     "sentiment_posts": 0
   },
@@ -123,7 +123,7 @@
     },
     "recent_volume": 0.0,
     "cr_ratio": 1.0,
-    "scanned_at": "2026-12-22T06:20:35.653119",
+    "scanned_at": "2026-12-22T14:28:21.728059",
     "sentiment_score": 0.5,
     "sentiment_posts": 0
   },
@@ -155,7 +155,7 @@
     },
     "recent_volume": 562417.0,
     "cr_ratio": 1.0,
-    "scanned_at": "2026-12-22T06:20:14.103859",
+    "scanned_at": "2026-12-22T14:27:28.869845",
     "sentiment_score": 0.5,
     "sentiment_posts": 0
   },
@@ -187,7 +187,7 @@
     },
     "recent_volume": 35275.0,
     "cr_ratio": 0.12,
-    "scanned_at": "2026-12-22T06:20:43.337532",
+    "scanned_at": "2026-12-22T14:28:40.922366",
     "sentiment_score": 0.5,
     "sentiment_posts": 0
   },
@@ -197,7 +197,7 @@
     "price": 57.07,
     "rvol": 0.47,
     "atr_pct": 1.85,
-    "atr_value": 1.0579,
+    "atr_value": 1.0586,
     "volume_velocity": 0.19,
     "is_trending": true,
     "market_cap": 13173456896,
@@ -208,18 +208,18 @@
     "gap_pct": 0.0,
     "vwap_multiplier": 1.2,
     "gap_bonus": 1.0,
-    "score": 12.62,
+    "score": 12.61,
     "pulse_score": 0.02,
     "passes_filters": false,
     "filters": {
       "rvol": false,
       "atr": false,
       "trend": true,
-      "cr": false
+      "cr": true
     },
     "recent_volume": 364713.0,
     "cr_ratio": 0.6,
-    "scanned_at": "2026-12-22T06:20:34.561444",
+    "scanned_at": "2026-12-22T14:28:19.148604",
     "sentiment_score": 0.5,
     "sentiment_posts": 0
   },
@@ -251,7 +251,7 @@
     },
     "recent_volume": 9144128.0,
     "cr_ratio": 1.0,
-    "scanned_at": "2026-12-22T06:20:13.726387",
+    "scanned_at": "2026-12-22T14:27:27.874839",
     "sentiment_score": 0.5,
     "sentiment_posts": 0
   },
@@ -283,7 +283,7 @@
     },
     "recent_volume": 931061.0,
     "cr_ratio": 0.25,
-    "scanned_at": "2026-12-22T06:20:32.024117",
+    "scanned_at": "2026-12-22T14:28:12.695753",
     "sentiment_score": 0.5,
     "sentiment_posts": 0
   },
@@ -315,7 +315,7 @@
     },
     "recent_volume": 5076754.0,
     "cr_ratio": 0.5,
-    "scanned_at": "2026-12-22T06:20:41.018798",
+    "scanned_at": "2026-12-22T14:28:35.368296",
     "sentiment_score": 0.5,
     "sentiment_posts": 0
   }
