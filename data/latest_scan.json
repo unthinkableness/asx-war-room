@@ -27,7 +27,7 @@
     },
     "recent_volume": 0.0,
     "cr_ratio": 1.0,
-    "scanned_at": "2026-12-24T12:51:31.249567",
+    "scanned_at": "2026-12-25T05:33:29.747610",
     "sentiment_score": 0.5,
     "sentiment_posts": 0
   },
@@ -59,7 +59,7 @@
     },
     "recent_volume": 0.0,
     "cr_ratio": 1.0,
-    "scanned_at": "2026-12-24T12:51:24.495617",
+    "scanned_at": "2026-12-25T05:33:25.035011",
     "sentiment_score": 0.5,
     "sentiment_posts": 0
   },
@@ -68,8 +68,8 @@
     "asx_code": "SDF",
     "price": 5.77,
     "rvol": 0.0,
-    "atr_pct": 0.24,
-    "atr_value": 0.0136,
+    "atr_pct": 0.21,
+    "atr_value": 0.0122,
     "volume_velocity": 0.0,
     "is_trending": true,
     "market_cap": 6416192000,
@@ -80,7 +80,7 @@
     "gap_pct": 0.0,
     "vwap_multiplier": 1.2,
     "gap_bonus": 1.0,
-    "score": 16.18,
+    "score": 17.11,
     "pulse_score": 0.0,
     "passes_filters": false,
     "filters": {
@@ -91,7 +91,7 @@
     },
     "recent_volume": 0.0,
     "cr_ratio": 1.0,
-    "scanned_at": "2026-12-24T12:51:26.097607",
+    "scanned_at": "2026-12-25T05:33:26.187609",
     "sentiment_score": 0.5,
     "sentiment_posts": 0
   },
@@ -123,7 +123,7 @@
     },
     "recent_volume": 225596.0,
     "cr_ratio": 0.17,
-    "scanned_at": "2026-12-24T12:51:22.506480",
+    "scanned_at": "2026-12-25T05:33:23.590774",
     "sentiment_score": 0.5,
     "sentiment_posts": 0
   },
@@ -155,7 +155,7 @@
     },
     "recent_volume": 8397.0,
     "cr_ratio": 0.9,
-    "scanned_at": "2026-12-24T12:51:38.839696",
+    "scanned_at": "2026-12-25T05:33:35.259347",
     "sentiment_score": 0.5,
     "sentiment_posts": 0
   },
@@ -187,7 +187,7 @@
     },
     "recent_volume": 3751271.0,
     "cr_ratio": 1.0,
-    "scanned_at": "2026-12-24T12:50:45.256570",
+    "scanned_at": "2026-12-25T05:32:56.230463",
     "sentiment_score": 0.5,
     "sentiment_posts": 0
   },
@@ -219,7 +219,7 @@
     },
     "recent_volume": 1787053.0,
     "cr_ratio": 0.56,
-    "scanned_at": "2026-12-24T12:51:41.425870",
+    "scanned_at": "2026-12-25T05:33:37.142472",
     "sentiment_score": 0.5,
     "sentiment_posts": 0
   },
@@ -251,7 +251,7 @@
     },
     "recent_volume": 422507.0,
     "cr_ratio": 1.0,
-    "scanned_at": "2026-12-24T12:50:47.236934",
+    "scanned_at": "2026-12-25T05:32:57.643842",
     "sentiment_score": 0.5,
     "sentiment_posts": 0
   },
@@ -283,7 +283,7 @@
     },
     "recent_volume": 3870.0,
     "cr_ratio": 1.0,
-    "scanned_at": "2026-12-24T12:50:36.042021",
+    "scanned_at": "2026-12-25T05:32:50.128412",
     "sentiment_score": 0.5,
     "sentiment_posts": 0
   },
@@ -315,7 +315,7 @@
     },
     "recent_volume": 225558.0,
     "cr_ratio": 1.0,
-    "scanned_at": "2026-12-24T12:51:00.348716",
+    "scanned_at": "2026-12-25T05:33:07.703783",
     "sentiment_score": 0.5,
     "sentiment_posts": 0
   }
