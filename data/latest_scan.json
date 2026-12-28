@@ -27,7 +27,7 @@
     },
     "recent_volume": 0.0,
     "cr_ratio": 1.0,
-    "scanned_at": "2026-12-25T12:35:45.051341",
+    "scanned_at": "2026-12-28T05:49:02.347293",
     "sentiment_score": 0.5,
     "sentiment_posts": 0
   },
@@ -59,7 +59,7 @@
     },
     "recent_volume": 0.0,
     "cr_ratio": 1.0,
-    "scanned_at": "2026-12-25T12:35:41.481289",
+    "scanned_at": "2026-12-28T05:48:56.965100",
     "sentiment_score": 0.5,
     "sentiment_posts": 0
   },
@@ -91,7 +91,7 @@
     },
     "recent_volume": 0.0,
     "cr_ratio": 1.0,
-    "scanned_at": "2026-12-25T12:35:42.301601",
+    "scanned_at": "2026-12-28T05:48:58.247480",
     "sentiment_score": 0.5,
     "sentiment_posts": 0
   },
@@ -123,7 +123,7 @@
     },
     "recent_volume": 225596.0,
     "cr_ratio": 0.17,
-    "scanned_at": "2026-12-25T12:35:40.409836",
+    "scanned_at": "2026-12-28T05:48:55.285391",
     "sentiment_score": 0.5,
     "sentiment_posts": 0
   },
@@ -155,7 +155,7 @@
     },
     "recent_volume": 8397.0,
     "cr_ratio": 0.9,
-    "scanned_at": "2026-12-25T12:35:49.036845",
+    "scanned_at": "2026-12-28T05:49:08.396413",
     "sentiment_score": 0.5,
     "sentiment_posts": 0
   },
@@ -187,7 +187,7 @@
     },
     "recent_volume": 3751271.0,
     "cr_ratio": 1.0,
-    "scanned_at": "2026-12-25T12:35:19.611841",
+    "scanned_at": "2026-12-28T05:48:22.794504",
     "sentiment_score": 0.5,
     "sentiment_posts": 0
   },
@@ -219,7 +219,7 @@
     },
     "recent_volume": 1787053.0,
     "cr_ratio": 0.56,
-    "scanned_at": "2026-12-25T12:35:50.367343",
+    "scanned_at": "2026-12-28T05:49:10.438811",
     "sentiment_score": 0.5,
     "sentiment_posts": 0
   },
@@ -232,7 +232,7 @@
     "atr_value": 0.1182,
     "volume_velocity": 0.21,
     "is_trending": true,
-    "market_cap": 5306717696,
+    "market_cap": 5302508032,
     "vwap": 7.7151,
     "vwap_distance_pct": 7.06,
     "vwap_position": "above",
@@ -251,7 +251,7 @@
     },
     "recent_volume": 422507.0,
     "cr_ratio": 1.0,
-    "scanned_at": "2026-12-25T12:35:20.745478",
+    "scanned_at": "2026-12-28T05:48:24.488085",
     "sentiment_score": 0.5,
     "sentiment_posts": 0
   },
@@ -283,7 +283,7 @@
     },
     "recent_volume": 3870.0,
     "cr_ratio": 1.0,
-    "scanned_at": "2026-12-25T12:35:15.161987",
+    "scanned_at": "2026-12-28T05:48:15.954249",
     "sentiment_score": 0.5,
     "sentiment_posts": 0
   },
@@ -315,7 +315,7 @@
     },
     "recent_volume": 225558.0,
     "cr_ratio": 1.0,
-    "scanned_at": "2026-12-25T12:35:28.103715",
+    "scanned_at": "2026-12-28T05:48:36.822940",
     "sentiment_score": 0.5,
     "sentiment_posts": 0
   }
